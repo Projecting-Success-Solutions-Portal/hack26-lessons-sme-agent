@@ -1,0 +1,127 @@
+{
+  "event": {
+    "name": "hack26",
+    "slug": "hack26",
+    "repo": "hack26",
+    "topics": [
+      "solution-centre",
+      "hack26",
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "prototyping",
+      "collaboration",
+      "challenge1",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "risk-management",
+      "tacit-knowledge",
+      "heuristics",
+      "project-risk"
+    ],
+    "technologies": [
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "streamlit",
+      "reportlab",
+      "pandas",
+      "microsoft-excel",
+      "dataverse",
+      "power-apps",
+      "power-automate",
+      "copilot-studio",
+      "jupyter",
+      "google-gemini",
+      "openpyxl",
+      "fuzzywuzzy",
+      "json",
+      "microsoft-copilot",
+      "office-365",
+      "project-scheduling-tools",
+      "microsoft-office",
+      "primavera-p6",
+      "document-analysis",
+      "knowledge-bases",
+      "search",
+      "pdfplumber",
+      "sentence-transformers"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Ghosts of Projects Past",
+      "challenge_description": "This challenge, presented by the MOD, focuses on preventing repeated delivery failures by unlocking lessons hidden in historic project assurance artefacts, particularly Gateway reviews. Teams explore how large language models and related AI techniques can automatically extract both explicit and implicit lessons, organise them into a structured and searchable Lessons Library, and make them reusable at project start\u2011up and review stages to strengthen learning and assurance across portfolios.",
+      "challenge_slug": "challenge4",
+      "team_name": "Lessons SME Agent",
+      "team_slug": "d",
+      "name": "hack26-lessons-sme-agent",
+      "child_repo_path": "submissions/hack26-challenge4-d",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack26-lessons-sme-agent.git",
+      "description": "The team designed a context-aware Lessons SME Agent that builds on an existing Lessons Library to deliver targeted, actionable insights from historic MOD Gateway Reviews. Their work shows how semantic retrieval and persona-driven prompts can surface the most relevant lessons and recommended actions for different roles and project phases.",
+      "key_outcomes": "More relevant lessons delivered at the point of need; reduced effort for project managers and reviewers to interpret past assurance findings; increased likelihood that lessons are acted upon rather than archived; stronger link between assurance insight and delivery decisions.",
+      "important_files": [
+        {
+          "path": "Branch 2.docx",
+          "purpose": "Defines the Branch 2 plan for turning a lessons library into targeted, context-aware intelligence via retrieval and recommendation logic."
+        },
+        {
+          "path": "CoPilot Agent Methodology.docx",
+          "purpose": "Describes the design and behaviour of a Copilot-based Lessons Learned SME Agent, including persona-specific analysis and outputs."
+        },
+        {
+          "path": "Personna Templates.docx",
+          "purpose": "Provides structured persona prompt templates to drive tailored lesson retrieval and recommendations."
+        }
+      ],
+      "required_fields": {
+        "summary": "A Lessons SME Agent that delivers targeted, actionable guidance from historic Gateway Review lessons.",
+        "problem": "Captured lessons are rarely delivered to the right people at the right time to influence project decisions.",
+        "approach": "Use semantic retrieval and LLM prompting to match lessons to user role, project phase, and stated concerns.",
+        "deliverables": "Lessons SME Agent concept, persona-based prompt templates, and retrieval-driven recommendation logic."
+      },
+      "thumbnail_path": "Master of Lessons Logo White.png",
+      "topics": [
+        "solution-centre",
+        "hack26",
+        "challenge4",
+        "python",
+        "sentence-transformers",
+        "vector-databases",
+        "retrieval-augmented-generation",
+        "large-language-models",
+        "microsoft-copilot",
+        "lessons-learned",
+        "project-assurance",
+        "knowledge-management",
+        "semantic-search",
+        "decision-support",
+        "governance"
+      ],
+      "technologies": [
+        "python",
+        "sentence-transformers",
+        "vector-databases",
+        "retrieval-augmented-generation",
+        "large-language-models",
+        "microsoft-copilot"
+      ],
+      "members": []
+    }
+  ]
+}
